@@ -192,8 +192,6 @@ I'm a **MERN Stack Developer** from Bangladesh, currently in my 2nd year of Hono
       alt="Top Languages"
     />
   </a>
-
-  ![GitHub Stats](https://streak-stats.demolab.com?user=WahiduzzamanSakib&theme=default&hide_border=true)
 </div>
 
 <br />
